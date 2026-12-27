@@ -85,5 +85,7 @@ site:
     - title: Springer Open Access Book
       url: https://link.springer.com/book/10.1007/978-3-030-61601-4
   nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
       url: https://github.com/QuadriviumPress/quantumComputingForTheQuantumCurious/blob/main/SOURCES.md
