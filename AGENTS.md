@@ -29,3 +29,10 @@ answers in the narrative. Converting them wholesale to `{exercise}` and
 dropdown `{solution}` directives would change that teaching sequence. Use the
 shared presentation pattern for new standalone problems when it helps the
 reader; review existing questions individually before converting them.
+
+## Published site checks
+
+Both `build` and `check` run `scripts/check-site.mjs`. Keep the published
+page slugs in `scripts/site-check.json` aligned with the TOC when renaming pages.
+For reviewed JPEG photographs, `node scripts/web-photos.mjs images/photo.jpg`
+writes a sibling AVIF. Preserve the original and its attribution.
