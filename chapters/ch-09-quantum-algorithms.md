@@ -5,6 +5,12 @@ label: ch-9
 doi: 10.1007/978-3-030-61601-4_9
 ---
 
++++ { "tags": ["no-pdf"] }
+
+[Big Ideas](#sec-9-5) · [Activities](#sec-9-6) · [Check Your Understanding](#sec-9-7)
+
++++
+
 We have come a long way from Chap. [](#ch-1). The Stern–Gerlach and Mach–Zehnder examples introduced superposition, measurement, and interference. We have applied gates to qubits, discussed cryptographic uses and risks, and used entanglement in a teleportation protocol. Now we can combine these ideas in a quantum algorithm.
 
 A *quantum algorithm* is a sequence of operations designed to solve a specified task using qubits. Grover's algorithm, for example, uses amplitude amplification to reduce the number of queries needed for an unstructured search from order $N$ to order $\sqrt N$; this does not imply that searching an ordinary database will be faster in practice.[^10] Here we study the Deutsch–Jozsa algorithm, which uses interference to solve a carefully defined query problem with fewer queries than any deterministic classical algorithm.

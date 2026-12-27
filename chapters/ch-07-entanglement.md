@@ -5,6 +5,12 @@ label: ch-7
 doi: 10.1007/978-3-030-61601-4_7
 ---
 
++++ { "tags": ["no-pdf"] }
+
+[Big Ideas](#sec-7-10) · [Activities](#sec-7-11) · [Check Your Understanding](#sec-7-12)
+
++++
+
 So far, we have discussed the manipulation and measurement of a single qubit. **Quantum entanglement** can arise when two or more qubits share a state that cannot be written as a product of their individual states. Entangled qubits can show correlations that no local classical model can reproduce. Quantum algorithms can use these correlations together with interference, although entanglement alone does not guarantee a speedup.
 
 (sec-7-1)=

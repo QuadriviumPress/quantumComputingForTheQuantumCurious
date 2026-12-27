@@ -14,6 +14,17 @@ This MyST Markdown edition adapts the printed book with documented editorial cor
 equations are live LaTeX, all figures are the original book artwork, and
 the chapter-ending worksheets are included.
 
++++ { "tags": ["no-pdf"] }
+
+## Start reading
+
+Begin with [Introduction to Superposition](chapters/ch-01-introduction-to-superposition.md).
+Try the [Quantum Tic-Tac-Toe worksheet](#sec-10-3) from section 1.4.
+Then use the questions in section 1.5 to explain how superposition differs
+from an ordinary mixture.
+
++++
+
 ## Contents
 
 :::{toc}

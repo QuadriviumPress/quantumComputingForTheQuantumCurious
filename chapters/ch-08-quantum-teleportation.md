@@ -5,6 +5,12 @@ label: ch-8
 doi: 10.1007/978-3-030-61601-4_8
 ---
 
++++ { "tags": ["no-pdf"] }
+
+[Big Ideas](#sec-8-3) · [Check Your Understanding](#sec-8-4)
+
++++
+
 One application of entanglement is **quantum teleportation**, a protocol that transfers an *unknown* quantum state to a distant qubit. It requires a previously shared entangled pair and two classical bits sent from the sender to the receiver. The original qubit's state is lost when the sender measures it, so the protocol does not copy an unknown state or violate the no-cloning theorem.[^1] No person or particle travels through the classical communication channel.
 
 (sec-8-1)=
