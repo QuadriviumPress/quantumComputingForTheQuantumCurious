@@ -44,6 +44,8 @@ project:
     - file: chapters/ch-08-quantum-teleportation.md
     - file: chapters/ch-09-quantum-algorithms.md
     - file: chapters/ch-10-worksheets.md
+    - file: SOURCES.md
+      searchable: false
   exports:
     - id: book-pdf
       format: pdf
@@ -80,7 +82,6 @@ site:
     logo_dark: images/logo-dark.svg
     logo_alt: Quantum circuit wire with a Hadamard gate
     logo_text: Quantum Computing
-    logo_url: /
   actions:
     - title: Springer Open Access Book
       url: https://link.springer.com/book/10.1007/978-3-030-61601-4
@@ -88,4 +89,4 @@ site:
     - title: Book catalogue
       url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
-      url: https://github.com/QuadriviumPress/quantumComputingForTheQuantumCurious/blob/main/SOURCES.md
+      url: /sources

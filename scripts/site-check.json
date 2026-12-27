@@ -1,6 +1,7 @@
 {
   "search": {
-    "ch-01-introduction-to-superposition": true
+    "ch-01-introduction-to-superposition": true,
+    "sources": false
   },
   "maxWebBytes": 13000000,
   "maxExportBytes": 11000000
