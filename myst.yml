@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   title: Quantum Computing for the Quantum Curious
   short_title: Quantum Computing
@@ -23,15 +25,6 @@ project:
   license: CC-BY-4.0
   open_access: true
   github: QuadriviumPress/quantumComputingForTheQuantumCurious
-  error_rules:
-    # Remote hosts often answer 403, 404, or 5xx to the CI checker even when the
-    # page is fine in a browser. Internal links and missing files still fail.
-    - rule: link-resolves
-      severity: ignore
-      keys:
-        - "{http,https}://**"
-    - rule: doi-link-valid
-      severity: ignore
   toc:
     - file: index.md
     - file: chapters/ch-01-introduction-to-superposition.md
@@ -73,7 +66,6 @@ project:
         - file: chapters/ch-10-worksheets.md
           level: 0
 site:
-  template: book-theme
   title: Quantum Computing for the Quantum Curious
   options:
     style: css/custom.css
@@ -85,8 +77,3 @@ site:
   actions:
     - title: Springer Open Access Book
       url: https://link.springer.com/book/10.1007/978-3-030-61601-4
-  nav:
-    - title: Book catalogue
-      url: https://quadriviumpress.github.io/
-    - title: Sources & Attribution
-      url: /sources
