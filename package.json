@@ -12,7 +12,7 @@
   "scripts": {
     "start": "myst start",
     "build": "myst build --html && myst-tools pwa && myst-tools check-site",
-    "verify": "myst-tools verify && python3 scripts/verify_book.py",
+    "verify": "myst-tools verify && myst-tools structure --print",
     "check": "npm run verify && myst build --html --strict --check-links && myst-tools check-site",
     "build:pdf": "scripts/build-pdf.sh"
   },
@@ -20,6 +20,6 @@
     "mystmd": "1.15.0",
     "sharp": "0.35.6",
     "yaml": "2.9.1",
-    "@quadriviumpress/myst-tools": "2.4.0"
+    "@quadriviumpress/myst-tools": "2.5.0"
   }
 }

@@ -18,7 +18,7 @@ npm run build:pdf
 
 ## Intentional differences
 
-- `verify` runs `python3 scripts/verify_book.py`.
+- `verify` runs `myst-tools verify` and `myst-tools structure --print`.
 - `build:pdf` generates the edited book from MyST using a local XeLaTeX
   template. It requires XeLaTeX, latexmk, `pdfinfo`, and `pdftotext`.
 
