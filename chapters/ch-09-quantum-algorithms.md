@@ -104,7 +104,7 @@ Before we go through the Deutsch-Jozsa Algorithm in detail, it will be useful to
 
 ```{figure} ../images/ch-09/490703_1_En_9_Fig3_HTML.png
 :label: fig-9-3
-:alt: The Mach-Zehnder interferometer altered to implement the cartoon version of the Deutsch-Jozsa algorithm. The function implementations are shown in Fig. [](#fig-9-5)
+:alt: The Mach-Zehnder interferometer altered to implement the cartoon version of the Deutsch-Jozsa algorithm. The function implementations are shown in Fig. 9.5
 
 
 The Mach-Zehnder interferometer altered to implement the cartoon version of the Deutsch-Jozsa algorithm. The function implementations are shown in Fig. [](#fig-9-5).
