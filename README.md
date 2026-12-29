@@ -49,3 +49,7 @@ https://quadriviumpress.com/quantumComputingForTheQuantumCurious/
 © The Author(s) 2021. The original book and this MyST edition are licensed
 under the [Creative Commons Attribution 4.0 International License
 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+## Source conversion
+
+See [Bindery’s conversion guide and Python helpers](https://github.com/QuadriviumPress/bindery/tree/main/skills/quadrivium-book-to-myst) for EPUB extraction, PDF rendering, cropping and LaTeX splitting.
