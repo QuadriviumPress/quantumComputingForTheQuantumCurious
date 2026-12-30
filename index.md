@@ -31,6 +31,13 @@ from an ordinary mixture.
 :context: project
 :::
 
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->
+
 ## Attribution
 
 © The Author(s) 2021. This book is licensed under the
