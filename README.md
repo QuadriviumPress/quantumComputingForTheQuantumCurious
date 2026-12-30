@@ -11,7 +11,7 @@ open-access work at
 [doi:10.1007/978-3-030-61601-4](https://doi.org/10.1007/978-3-030-61601-4).
 This web-native adaptation retains the original equations, figures, worksheets,
 and chapter structure while documenting editorial corrections in
-[`reviews/editorial-review.md`](reviews/editorial-review.md).
+[`reviews/editorial-review.md`](https://github.com/QuadriviumPress/quantumComputingForTheQuantumCurious/blob/13ed6aecbf2e0ffed7214abc4a8b4e8867ca44ca/reviews/editorial-review.md).
 
 ## Read and edit the MyST edition
 
