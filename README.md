@@ -31,6 +31,7 @@ npm run verify         # structural and conversion checks
 npm run build          # static site in _build/html/
 npm run check          # verify and build
 npm run build:pdf      # edited print edition in exports/
+npm run build:docx     # Word edition in exports/
 ```
 
 CI runs on pull requests (`.github/workflows/ci.yml`); pushes to `main`

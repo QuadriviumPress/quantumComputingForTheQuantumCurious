@@ -20,6 +20,7 @@ npm run build
 npm run verify
 npm run check
 npm run build:pdf
+npm run build:docx
 ```
 
 `npm run check` is the production-equivalent verification and HTML build.
@@ -27,6 +28,7 @@ npm run build:pdf
 ## Intentional differences
 
 - `verify` runs `myst-tools verify` and `myst-tools structure --print`.
+- Print exports: `build:exports`, `build:pdf`, `build:docx`.
 - `build:pdf` generates the edited book from MyST using a local XeLaTeX
   template. It requires XeLaTeX, latexmk, `pdfinfo`, and `pdftotext`.
 

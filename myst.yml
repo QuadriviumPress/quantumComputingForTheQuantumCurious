@@ -25,6 +25,21 @@ project:
   license: CC-BY-4.0
   open_access: true
   github: QuadriviumPress/quantumComputingForTheQuantumCurious
+  thumbnail: images/social-card.png
+  subject: Physics
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
   abbreviations:
     SGA: Stern–Gerlach apparatus
     CNOT: controlled-NOT gate
@@ -43,11 +58,15 @@ project:
     - file: SOURCES.md
       searchable: false
   downloads:
-    - id: book-pdf
+    - file: exports/quantum-computing-for-the-quantum-curious.pdf
       title: Download the book (PDF)
+      static: true
+    - file: exports/quantum-computing-for-the-quantum-curious.docx
+      title: Download the book (Word)
+      static: true
   exports:
-    - id: book-pdf
-      format: pdf
+    - id: book
+      format: pdf+tex
       template: ./templates/book
       output: exports/quantum-computing-for-the-quantum-curious.pdf
       articles:
@@ -84,3 +103,10 @@ site:
   actions:
     - title: Springer Open Access Book
       url: https://link.springer.com/book/10.1007/978-3-030-61601-4
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/quantumComputingForTheQuantumCurious/issues/new?labels=correction
