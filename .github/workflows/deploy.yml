@@ -17,4 +17,4 @@ jobs:
     with:
       build-command: npm run deploy
       output-dir: _build/html
-      install-command: npm ci && sudo apt-get update && sudo apt-get install -y --no-install-recommends texlive-xetex texlive-latex-extra lmodern latexmk poppler-utils
+      install-command: npm ci && sudo apt-get update && sudo apt-get install -y --no-install-recommends texlive-xetex texlive-latex-extra texlive-plain-generic texlive-fonts-recommended lmodern latexmk poppler-utils
