@@ -318,18 +318,18 @@ For those interested in hands-on experiments, see QuTools[^8]
 
 
 7. Can you predict the state produced by these quantum circuits? Try them out on the IBM quantum computer.
-   - (a) ![Quantum circuit for Problem 7a](../images/ch-07/490703_1_En_7_Figa_HTML.gif)
-   - (b) ![Quantum circuit for Problem 7b](../images/ch-07/490703_1_En_7_Figb_HTML.gif)
-   - (c) ![Quantum circuit for Problem 7c](../images/ch-07/490703_1_En_7_Figc_HTML.gif)
-   - (d) ![Quantum circuit for Problem 7d](../images/ch-07/490703_1_En_7_Figd_HTML.gif)
+   - (a) ![Quantum circuit for Problem 7a](../images/ch-07/490703_1_En_7_Figa_HTML.png)
+   - (b) ![Quantum circuit for Problem 7b](../images/ch-07/490703_1_En_7_Figb_HTML.png)
+   - (c) ![Quantum circuit for Problem 7c](../images/ch-07/490703_1_En_7_Figc_HTML.png)
+   - (d) ![Quantum circuit for Problem 7d](../images/ch-07/490703_1_En_7_Figd_HTML.png)
 8. Can you predict which states will be produced by these quantum circuits?
-   - (a) ![Quantum circuit for Problem 8a](../images/ch-07/490703_1_En_7_Fige_HTML.gif)
-   - (b) ![Quantum circuit for Problem 8b](../images/ch-07/490703_1_En_7_Figf_HTML.gif)
-   - (c) ![Quantum circuit for Problem 8c](../images/ch-07/490703_1_En_7_Figg_HTML.gif)
-   - (d) ![Quantum circuit for Problem 8d](../images/ch-07/490703_1_En_7_Figh_HTML.gif)
+   - (a) ![Quantum circuit for Problem 8a](../images/ch-07/490703_1_En_7_Fige_HTML.png)
+   - (b) ![Quantum circuit for Problem 8b](../images/ch-07/490703_1_En_7_Figf_HTML.png)
+   - (c) ![Quantum circuit for Problem 8c](../images/ch-07/490703_1_En_7_Figg_HTML.png)
+   - (d) ![Quantum circuit for Problem 8d](../images/ch-07/490703_1_En_7_Figh_HTML.png)
 9. Can you predict the state produced by these quantum circuits? Note: to put the circuit in a) on the IBM quantum computer, you need to use the code (rather than the click-and-drag interface) to put the second CNOT control on the bottom qubit.
-   - (a) ![Quantum circuit for Problem 9a](../images/ch-07/490703_1_En_7_Figi_HTML.gif)
-   - (b) ![Quantum circuit for Problem 9b](../images/ch-07/490703_1_En_7_Figj_HTML.gif)
+   - (a) ![Quantum circuit for Problem 9a](../images/ch-07/490703_1_En_7_Figi_HTML.png)
+   - (b) ![Quantum circuit for Problem 9b](../images/ch-07/490703_1_En_7_Figj_HTML.png)
 10. Use the IBM Q[^9] simulator to create the entangled state $\frac {1}{\sqrt {2}}|{01}\rangle +\frac {1}{\sqrt {2}}|{10}\rangle$.
 11. Suppose Alice and Bob each hold one qubit of an entangled pair. Alice measures hers. What results can Bob observe locally, before hearing from Alice? Can they use the correlation to send a message faster than light? Explain.
 

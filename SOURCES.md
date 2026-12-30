@@ -12,3 +12,6 @@ under CC BY 4.0.
 Several worksheet figures identify QuVis and PhET licenses directly in their
 captions. Those component attributions must be retained when reusing the
 material, and new third-party material must be documented the same way.
+
+The ten circuit diagrams in Chapter 7, problems 7–9, use lossless PNG copies
+for compatibility with XeLaTeX. The original GIFs are in `source/images/ch-07/`.
