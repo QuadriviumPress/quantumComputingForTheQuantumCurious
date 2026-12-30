@@ -25,6 +25,9 @@ project:
   license: CC-BY-4.0
   open_access: true
   github: QuadriviumPress/quantumComputingForTheQuantumCurious
+  abbreviations:
+    SGA: Stern–Gerlach apparatus
+    CNOT: controlled-NOT gate
   toc:
     - file: index.md
     - file: chapters/ch-01-introduction-to-superposition.md
@@ -39,6 +42,9 @@ project:
     - file: chapters/ch-10-worksheets.md
     - file: SOURCES.md
       searchable: false
+  downloads:
+    - id: book-pdf
+      title: Download the book (PDF)
   exports:
     - id: book-pdf
       format: pdf
@@ -68,6 +74,7 @@ project:
 site:
   title: Quantum Computing for the Quantum Curious
   options:
+    outline_maxdepth: 2
     style: css/custom.css
     favicon: images/favicon.svg
     logo: images/logo.svg

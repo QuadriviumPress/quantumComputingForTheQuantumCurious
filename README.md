@@ -38,7 +38,7 @@ deploy via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
 
 The PDF build uses a local template and requires XeLaTeX, latexmk, and
 `pdfinfo` and `pdftotext` from Poppler. It prints the edited MyST edition, including its
-attribution page. The web build does not need the print toolchain.
+attribution page. Local HTML previews work without the print toolchain. Run `npm run deploy` to rebuild the PDF and include it in the reader’s download menu.
 
 ## Live site
 
