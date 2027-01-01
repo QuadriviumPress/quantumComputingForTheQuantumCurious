@@ -11,6 +11,12 @@ doi: 10.1007/978-3-030-61601-4_8
 
 +++
 
+```{admonition} Does teleportation leave an independent copy of the unknown state with the sender?
+:class: dropdown qp-review qp-chapter
+
+No. The joint measurement removes the original state as an independent qubit. The receiver needs the classical result to complete the transfer.
+```
+
 One application of entanglement is **quantum teleportation**, a protocol that transfers an *unknown* quantum state to a distant qubit. It requires a previously shared entangled pair and two classical bits sent from the sender to the receiver. The original qubit's state is lost when the sender measures it, so the protocol does not copy an unknown state or violate the no-cloning theorem.[^1] No person or particle travels through the classical communication channel.
 
 (sec-8-1)=

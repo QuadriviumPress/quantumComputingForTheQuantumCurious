@@ -11,6 +11,12 @@ doi: 10.1007/978-3-030-61601-4_3
 
 +++
 
+```{admonition} Does a single photon produce half a detection at each output of an ideal balanced beam splitter?
+:class: dropdown qp-review qp-chapter
+
+With one photon entering one port, only one detector fires per trial. The two outputs are equally likely.
+```
+
 Now that we have explored qubits and the phenomenon of superposition, we can ask the question: how do we know that superposition actually happens? What observations distinguish a quantum superposition of paths from a classical uncertainty about which path a particle took? In this chapter, we will use interference in a Mach–Zehnder interferometer to test these different descriptions. The observations support the quantum model, although the experiment alone does not settle every interpretation of quantum mechanics. A flipping coin illustrates uncertain outcomes, but it cannot model the relative phase and interference of quantum amplitudes. In this chapter, we will study some real physical examples of quantum particles in a superposition containing two states. These examples include a photon in a beam splitter and the Mach–Zehnder interferometer.
 
 (sec-3-1)=

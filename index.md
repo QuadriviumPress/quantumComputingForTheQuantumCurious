@@ -23,6 +23,34 @@ Try the [Quantum Tic-Tac-Toe worksheet](#sec-10-3) from section 1.4.
 Then use the questions in section 1.5 to explain how superposition differs
 from an ordinary mixture.
 
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} Can two pulses on a string cancel for an instant and still reappear?
+:class: dropdown qp-review
+
+Yes. In a linear medium opposite displacements can sum to zero during overlap. The pulses continue traveling through each other.
+
+[Review superposition](chapters/ch-01-introduction-to-superposition.md)
+```
+
+```{admonition} Does measuring a qubit in an equal superposition give half of each outcome in one trial?
+:class: dropdown qp-review
+
+A single measurement in that basis gives one of the two outcomes. Each has probability one half across repeated identical preparations.
+
+[Review qubits](chapters/ch-02-what-is-a-qubit.md)
+```
+
+```{admonition} What happens when you apply the same quantum bit flip twice?
+:class: dropdown qp-review
+
+The first flip swaps the amplitudes of zero and one. The second swaps them back, restoring the initial state.
+
+[Review quantum gates](chapters/ch-06-quantum-gates.md)
+```
+
 +++
 
 ## Contents

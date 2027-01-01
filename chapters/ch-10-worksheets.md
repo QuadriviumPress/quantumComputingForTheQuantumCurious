@@ -5,6 +5,12 @@ label: ch-10
 doi: 10.1007/978-3-030-61601-4_10
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Before each trial, record your prediction and measurement basis separately. Compare counts across repeated trials before interpreting a single result.
+```
+
 (sec-10-1)=
 ## 10.1 Correlation in Entangled States Lab
 

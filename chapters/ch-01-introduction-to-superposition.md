@@ -11,6 +11,12 @@ doi: 10.1007/978-3-030-61601-4_1
 
 +++
 
+```{admonition} What happens when two identical upward pulses overlap exactly on a linear string?
+:class: dropdown qp-review qp-chapter
+
+The displacements add. At full overlap the peak displacement is twice that of either pulse.
+```
+
 In this chapter, we review the concepts of classical and quantum superposition. Quantum superposition is central to many quantum phenomena. As we do not observe quantum phenomena in our everyday lives, it may seem confusing at first. However, as unintuitive as the quantum world may appear, experiments support quantum predictions in regimes where classical descriptions fail.[^1] Before going into specific details on quantum superposition, it is useful to explain how the term “superposition” is used in different contexts in both classical and quantum physics. At the end of the chapter, we present the related activities and questions. After gaining experience with quantum superposition from working through these problems, it will become more intuitive. The more experience you gain by advancing through this book, the more quantum superposition will make sense.
 
 (sec-1-1)=

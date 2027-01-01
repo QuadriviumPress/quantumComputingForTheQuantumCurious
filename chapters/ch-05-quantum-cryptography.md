@@ -11,6 +11,12 @@ doi: 10.1007/978-3-030-61601-4_5
 
 +++
 
+```{tip} As you read
+:class: qp-chapter
+
+Distinguish the choice of measurement basis from the result recorded in that basis. Which information do the two participants compare publicly?
+```
+
 The Internet can be thought of as a channel of information being sent from you to everyone else connected to the Internet. If you wanted to transmit your sensitive information (such as bank account numbers or military secrets) over the Internet, then you have to ensure that only the persons you intend to read your information have access to your sensitive data. Otherwise, everyone would be able to read your information, e.g., access your bank account details and transfer money out of your account. Therefore, one needs to encrypt any data sent over the Internet. Encryption, in this context, ensures that only the intended sender and receiver can understand any message being sent over an Internet channel.
 
 (sec-5-1)=

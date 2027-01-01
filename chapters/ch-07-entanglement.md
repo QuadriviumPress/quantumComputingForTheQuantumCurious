@@ -11,6 +11,12 @@ doi: 10.1007/978-3-030-61601-4_7
 
 +++
 
+```{admonition} Can individual outcomes be random while pairs of outcomes are perfectly correlated?
+:class: dropdown qp-review qp-chapter
+
+Yes. For a suitable entangled state and matching measurement bases, the two outcomes agree even though neither alone is predictable.
+```
+
 So far, we have discussed the manipulation and measurement of a single qubit. **Quantum entanglement** can arise when two or more qubits share a state that cannot be written as a product of their individual states. Entangled qubits can show correlations that no local classical model can reproduce. Quantum algorithms can use these correlations together with interference, although entanglement alone does not guarantee a speedup.
 
 (sec-7-1)=
