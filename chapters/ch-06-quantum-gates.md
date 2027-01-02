@@ -7,7 +7,7 @@ doi: 10.1007/978-3-030-61601-4_6
 
 +++ { "tags": ["no-pdf"] }
 
-[Big Ideas](#sec-6-6) · [Activities](#sec-6-7) · [Check Your Understanding](#sec-6-8) · [Before you move on](#check-06)
+[Big Ideas](#sec-6-6) · [Activities](#sec-6-7) · [Check Your Understanding](#sec-6-8) · [Applying a gate twice](#worked-06) · [Before you move on](#check-06)
 
 +++
 
@@ -281,6 +281,27 @@ Exploring gates on the IBM Quantum Computer [](#sec-10-4).
 [^5]: Classical hardware also suffers errors. Memory checks, error-correcting codes, and other engineering techniques help detect or correct them; merely rerunning an arbitrary program does not guarantee a correct result.
 
 [^6]: See [IBM Quantum's explanation of the no-cloning theorem](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/quantum-circuits/limitations-on-quantum-information).
+
+(worked-06)=
+## Applying a gate twice
+
+**Quick reference** — The Hadamard gate sends amplitudes $(a,b)$ to $((a+b)/\sqrt{2},(a-b)/\sqrt{2})$.
+
+```{admonition} Worked example
+**Problem** — Start with amplitudes $(1,0)$. What does a pair of consecutive Hadamard gates produce with no intervening measurement?
+
+**Strategy** — Keep the amplitudes coherent through both steps.
+
+**Solution** — The first gate gives $(1/\sqrt{2},1/\sqrt{2})$. The second adds equal terms in the first slot and subtracts them in the second, giving $(1,0)$.
+
+**Check** — The output has unit norm and measurement in the original basis gives zero with certainty.
+```
+
+```{warning} Common mistake
+Replacing amplitudes with probabilities halfway through loses the cancellation that determines the final result.
+```
+
+**Explore further** — See [operators and measurement](https://quadriviumpress.com/quantumMechanics/ch-03-operators-measurement/) in *Quantum Mechanics*.
 
 (check-06)=
 ## Before you move on

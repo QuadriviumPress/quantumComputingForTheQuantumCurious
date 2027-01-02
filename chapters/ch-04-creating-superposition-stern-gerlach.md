@@ -7,7 +7,7 @@ doi: 10.1007/978-3-030-61601-4_4
 
 +++ { "tags": ["no-pdf"] }
 
-[Big Ideas](#sec-4-5) · [Activities](#sec-4-6) · [Check Your Understanding](#sec-4-7) · [Before you move on](#check-04)
+[Big Ideas](#sec-4-5) · [Activities](#sec-4-6) · [Check Your Understanding](#sec-4-7) · [Following a selected spin beam](#worked-04) · [Before you move on](#check-04)
 
 +++
 
@@ -393,6 +393,27 @@ Quantum measurement collapse is used in many quantum applications such as crypto
 [^5]: These two properties can also be used to form a basis in a classical system, where states should be swapped for vectors.
 
 [^6]: [https://phet.colorado.edu/sims/stern-gerlach/stern-gerlach_en.html](https://phet.colorado.edu/sims/stern-gerlach/stern-gerlach_en.html).
+
+(worked-04)=
+## Following a selected spin beam
+
+**Quick reference** — For a spin-half particle prepared up along one axis, a perpendicular analyzer gives the two outcomes with equal probabilities.
+
+```{admonition} Worked example
+**Problem** — An ideal apparatus selects 80 particles in the up output along the vertical axis. How many should emerge up along a horizontal axis on average?
+
+**Strategy** — Use the number reaching the second analyzer as the starting population.
+
+**Solution** — Half of 80 gives an expected 40 particles in the horizontal up output.
+
+**Check** — The other output also averages 40, accounting for the full incident beam.
+```
+
+```{warning} Common mistake
+An expected count describes an average across repetitions. An individual run can give a different split.
+```
+
+**Explore further** — See [sequential Stern–Gerlach measurements](https://quadriviumpress.com/quantumMechanics/ch-01-stern-gerlach/) in *Quantum Mechanics*.
 
 (check-04)=
 ## Before you move on

@@ -27,6 +27,8 @@ Try the [Quantum Tic-Tac-Toe worksheet](#sec-10-3) from section 1.4.
 Then use the questions in section 1.5 to explain how superposition differs
 from an ordinary mixture.
 
+**Worked examples** · [Reading qubit amplitudes](chapters/ch-02-what-is-a-qubit.md#worked-02) · [Following a selected spin beam](chapters/ch-04-creating-superposition-stern-gerlach.md#worked-04) · [Applying a gate twice](chapters/ch-06-quantum-gates.md#worked-06)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.

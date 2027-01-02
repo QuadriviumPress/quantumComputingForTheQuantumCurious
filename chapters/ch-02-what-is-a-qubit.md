@@ -7,7 +7,7 @@ doi: 10.1007/978-3-030-61601-4_2
 
 +++ { "tags": ["no-pdf"] }
 
-[Big Ideas](#sec-2-5) · [Check Your Understanding](#sec-2-6) · [Before you move on](#check-02)
+[Big Ideas](#sec-2-5) · [Check Your Understanding](#sec-2-6) · [Reading qubit amplitudes](#worked-02) · [Before you move on](#check-02)
 
 +++
 
@@ -307,6 +307,27 @@ In a classical computer, the 0-bit and 1-bit values mathematically represent the
 [^2]: When formulating the mathematical representation of quantum mechanics, this is one of four fundamental assumptions that need to be made. The reason for the collapse is still unknown: [https://en.wikipedia.org/wiki/Wave_function_collapse](https://en.wikipedia.org/wiki/Wave_function_collapse). Read more at this link: [https://www.quantamagazine.org/how-quantum-trajectory-theory-lets-physicists-understand-whats-going-on-during-wave-function-collapse-20190703/](https://www.quantamagazine.org/how-quantum-trajectory-theory-lets-physicists-understand-whats-going-on-during-wave-function-collapse-20190703/).
 
 [^3]: Fermi National Accelerator Laboratory is researching how to make long-lived coherent qubits using their superconducting radio-frequency cavity expertise, i.e., [https://qis.fnal.gov/superconducting-quantum-systems/](https://qis.fnal.gov/superconducting-quantum-systems/).
+
+(worked-02)=
+## Reading qubit amplitudes
+
+**Quick reference** — In the measurement basis, outcome probabilities are the squared magnitudes of the normalized amplitudes.
+
+```{admonition} Worked example
+**Problem** — A qubit has amplitudes $3/5$ and $-4/5$ for zero and one. How often should one appear over many fresh preparations?
+
+**Strategy** — Square the magnitude of the second amplitude.
+
+**Solution** — The probability of one is $16/25=0.64$, corresponding to about 64% of trials.
+
+**Check** — The probability of zero is $9/25$. The two probabilities sum to one.
+```
+
+```{warning} Common mistake
+A negative amplitude still gives a positive probability. Preserve its sign when combining amplitudes before a measurement.
+```
+
+**Explore further** — See [the Born rule](https://quadriviumpress.com/quantumMechanics/ch-02-states-amplitudes/) in *Quantum Mechanics*.
 
 (check-02)=
 ## Before you move on
