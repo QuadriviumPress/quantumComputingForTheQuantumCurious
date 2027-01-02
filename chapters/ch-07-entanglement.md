@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-07-entanglement.pdf
+    title: Download chapter PDF
+    static: true
 title: 7. Entanglement
 short_title: "Ch. 7 — Entanglement"
 label: ch-7

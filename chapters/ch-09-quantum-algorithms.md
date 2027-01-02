@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-09-quantum-algorithms.pdf
+    title: Download chapter PDF
+    static: true
 title: 9. Quantum Algorithms
 short_title: "Ch. 9 — Algorithms"
 label: ch-9

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-01-introduction-to-superposition.pdf
+    title: Download chapter PDF
+    static: true
 title: 1. Introduction to Superposition
 short_title: "Ch. 1 — Superposition"
 label: ch-1

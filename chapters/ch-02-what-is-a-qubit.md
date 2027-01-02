@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-02-what-is-a-qubit.pdf
+    title: Download chapter PDF
+    static: true
 title: 2. What Is a Qubit?
 short_title: "Ch. 2 — What Is a Qubit?"
 label: ch-2

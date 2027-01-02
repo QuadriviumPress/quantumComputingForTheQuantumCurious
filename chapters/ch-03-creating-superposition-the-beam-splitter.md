@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-03-creating-superposition-the-beam-splitter.pdf
+    title: Download chapter PDF
+    static: true
 title: "3. Creating Superposition: The Beam Splitter"
 short_title: "Ch. 3 — Beam Splitter"
 label: ch-3

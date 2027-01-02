@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-10-worksheets.pdf
+    title: Download chapter PDF
+    static: true
 title: 10. Worksheets
 short_title: "Ch. 10 — Worksheets"
 label: ch-10

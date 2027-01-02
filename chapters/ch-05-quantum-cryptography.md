@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-05-quantum-cryptography.pdf
+    title: Download chapter PDF
+    static: true
 title: 5. Quantum Cryptography
 short_title: "Ch. 5 — Cryptography"
 label: ch-5

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-04-creating-superposition-stern-gerlach.pdf
+    title: Download chapter PDF
+    static: true
 title: "4. Creating Superposition: Stern–Gerlach"
 short_title: "Ch. 4 — Stern–Gerlach"
 label: ch-4

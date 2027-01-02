@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-06-quantum-gates.pdf
+    title: Download chapter PDF
+    static: true
 title: 6. Quantum Gates
 short_title: "Ch. 6 — Quantum Gates"
 label: ch-6

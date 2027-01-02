@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-08-quantum-teleportation.pdf
+    title: Download chapter PDF
+    static: true
 title: 8. Quantum Teleportation
 short_title: "Ch. 8 — Teleportation"
 label: ch-8
