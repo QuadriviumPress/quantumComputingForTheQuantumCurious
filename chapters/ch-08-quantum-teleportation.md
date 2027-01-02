@@ -7,7 +7,7 @@ doi: 10.1007/978-3-030-61601-4_8
 
 +++ { "tags": ["no-pdf"] }
 
-[Big Ideas](#sec-8-3) · [Check Your Understanding](#sec-8-4)
+[Big Ideas](#sec-8-3) · [Check Your Understanding](#sec-8-4) · [Before you move on](#check-08)
 
 +++
 
@@ -211,3 +211,10 @@ Why is this protocol interesting? Imagine Alice and Bob shared an entangled pair
 [^2]: [https://www.jpl.nasa.gov/news/news.php?feature=4384](https://www.jpl.nasa.gov/news/news.php?feature=4384).
 
 [^3]: Fermi National Accelerator Laboratory is building a quantum teleportation experiment which will extend over large distances, helping to develop a future quantum internet, e.g., [https://qis.fnal.gov/quantum-teleportation-experiment/](https://qis.fnal.gov/quantum-teleportation-experiment/).
+
+(check-08)=
+## Before you move on
+
+What classical information must reach the receiver before the protocol is complete?
+
+Next · [9. Quantum Algorithms](ch-09-quantum-algorithms.md)

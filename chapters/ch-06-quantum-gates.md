@@ -7,7 +7,7 @@ doi: 10.1007/978-3-030-61601-4_6
 
 +++ { "tags": ["no-pdf"] }
 
-[Big Ideas](#sec-6-6) · [Activities](#sec-6-7) · [Check Your Understanding](#sec-6-8)
+[Big Ideas](#sec-6-6) · [Activities](#sec-6-7) · [Check Your Understanding](#sec-6-8) · [Before you move on](#check-06)
 
 +++
 
@@ -281,3 +281,10 @@ Exploring gates on the IBM Quantum Computer [](#sec-10-4).
 [^5]: Classical hardware also suffers errors. Memory checks, error-correcting codes, and other engineering techniques help detect or correct them; merely rerunning an arbitrary program does not guarantee a correct result.
 
 [^6]: See [IBM Quantum's explanation of the no-cloning theorem](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/quantum-circuits/limitations-on-quantum-information).
+
+(check-06)=
+## Before you move on
+
+Which single-qubit operation undoes a bit flip?
+
+Next · [7. Entanglement](ch-07-entanglement.md)

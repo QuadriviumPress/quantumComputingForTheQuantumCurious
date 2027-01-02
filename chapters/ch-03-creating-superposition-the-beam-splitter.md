@@ -7,7 +7,7 @@ doi: 10.1007/978-3-030-61601-4_3
 
 +++ { "tags": ["no-pdf"] }
 
-[Big Ideas](#sec-3-3) · [Check Your Understanding](#sec-3-4)
+[Big Ideas](#sec-3-3) · [Check Your Understanding](#sec-3-4) · [Before you move on](#check-03)
 
 +++
 
@@ -293,3 +293,10 @@ Furthermore, in the Mach–Zehnder experiment we created a superposition, perfor
 [^4]: A complex amplitude $e^{i\phi}$ with infinite possible phase angles $\phi$ does not affect the probability since $\lvert e^{i\phi}\rvert ^2 = 1$.
 
 [^5]: It should be noted that the technology has progressed so that most qubits are at present implemented using superconducting transmons and not using a Mach–Zehnder.
+
+(check-03)=
+## Before you move on
+
+How do the possible paths through a beam splitter differ from the recorded detection events?
+
+Next · [4. Creating Superposition: Stern–Gerlach](ch-04-creating-superposition-stern-gerlach.md)

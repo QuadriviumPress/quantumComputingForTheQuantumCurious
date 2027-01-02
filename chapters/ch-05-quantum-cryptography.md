@@ -7,7 +7,7 @@ doi: 10.1007/978-3-030-61601-4_5
 
 +++ { "tags": ["no-pdf"] }
 
-[Big Ideas](#sec-5-5) · [Activities](#sec-5-6) · [Check Your Understanding](#sec-5-7)
+[Big Ideas](#sec-5-5) · [Activities](#sec-5-6) · [Check Your Understanding](#sec-5-7) · [Before you move on](#check-05)
 
 +++
 
@@ -155,3 +155,10 @@ For those interested in hands-on experiments, see QuTools[^7]
 [^6]: [https://www.st-andrews.ac.uk/physics/quvis/simulations_html5/sims/cryptography-bb84/Quantum_Cryptography.html](https://www.st-andrews.ac.uk/physics/quvis/simulations_html5/sims/cryptography-bb84/Quantum_Cryptography.html).
 
 [^7]: [https://www.qutools.com/quantenkoffer_science-kit/](https://www.qutools.com/quantenkoffer_science-kit/).
+
+(check-05)=
+## Before you move on
+
+How do the two participants decide which measurement results to compare?
+
+Next · [6. Quantum Gates](ch-06-quantum-gates.md)

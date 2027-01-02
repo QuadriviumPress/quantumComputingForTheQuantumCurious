@@ -7,7 +7,7 @@ doi: 10.1007/978-3-030-61601-4_1
 
 +++ { "tags": ["no-pdf"] }
 
-[Big Ideas](#sec-1-3) · [Activities](#sec-1-4) · [Check Your Understanding](#sec-1-5)
+[Big Ideas](#sec-1-3) · [Activities](#sec-1-4) · [Check Your Understanding](#sec-1-5) · [Before you move on](#check-01)
 
 +++
 
@@ -116,3 +116,10 @@ Quantum Tic-Tac-Toe in Worksheet [](#sec-10-3)
 [^2]: [https://www.youtube.com/watch?v=uWMTOrux0LM](https://www.youtube.com/watch?v=uWMTOrux0LM).
 [^3]: Nielsen, M. A., & Chuang, I. L. (2000). *Quantum computation and quantum information*. New York: Cambridge University Press, p. 212.
 [^4]: [https://en.wikipedia.org/wiki/The_dress](https://en.wikipedia.org/wiki/The_dress).
+
+(check-01)=
+## Before you move on
+
+Sketch two pulses before, during, and after complete cancellation.
+
+Next · [2. What Is a Qubit?](ch-02-what-is-a-qubit.md)

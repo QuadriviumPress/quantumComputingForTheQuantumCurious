@@ -7,7 +7,7 @@ doi: 10.1007/978-3-030-61601-4_7
 
 +++ { "tags": ["no-pdf"] }
 
-[Big Ideas](#sec-7-10) · [Activities](#sec-7-11) · [Check Your Understanding](#sec-7-12)
+[Big Ideas](#sec-7-10) · [Activities](#sec-7-11) · [Check Your Understanding](#sec-7-12) · [Before you move on](#check-07)
 
 +++
 
@@ -356,3 +356,10 @@ For those interested in hands-on experiments, see QuTools[^8]
 [^8]: [https://www.qutools.com/quantum-physics-education-science-kits/](https://www.qutools.com/quantum-physics-education-science-kits/).
 
 [^9]: [https://quantum-computing.ibm.com](https://quantum-computing.ibm.com).
+
+(check-07)=
+## Before you move on
+
+How would you distinguish a statement about one qubit from a statement about joint outcomes?
+
+Next · [8. Quantum Teleportation](ch-08-quantum-teleportation.md)

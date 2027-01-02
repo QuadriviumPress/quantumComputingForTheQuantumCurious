@@ -7,7 +7,7 @@ doi: 10.1007/978-3-030-61601-4_4
 
 +++ { "tags": ["no-pdf"] }
 
-[Big Ideas](#sec-4-5) · [Activities](#sec-4-6) · [Check Your Understanding](#sec-4-7)
+[Big Ideas](#sec-4-5) · [Activities](#sec-4-6) · [Check Your Understanding](#sec-4-7) · [Before you move on](#check-04)
 
 +++
 
@@ -393,3 +393,10 @@ Quantum measurement collapse is used in many quantum applications such as crypto
 [^5]: These two properties can also be used to form a basis in a classical system, where states should be swapped for vectors.
 
 [^6]: [https://phet.colorado.edu/sims/stern-gerlach/stern-gerlach_en.html](https://phet.colorado.edu/sims/stern-gerlach/stern-gerlach_en.html).
+
+(check-04)=
+## Before you move on
+
+Predict what happens when two successive spin analyzers have the same orientation.
+
+Next · [5. Quantum Cryptography](ch-05-quantum-cryptography.md)

@@ -5,6 +5,8 @@ label: ch-10
 doi: 10.1007/978-3-030-61601-4_10
 ---
 
+[10.1 Correlation in Entangled States Lab](#sec-10-1) · [10.2 Polarizer Demo](#sec-10-2) · [10.3 Quantum Tic-Tac-Toe](#sec-10-3) · [10.4 Schrödinger’s Worm Using Five Qubits](#sec-10-4) · [10.5 Superposition vs. Mixed States Lab](#sec-10-5) · [10.6 Measurement Basis Lab](#sec-10-6) · [10.7 One-Time Pad](#sec-10-7) · [10.8 BB84 Quantum Key Distribution](#sec-10-8) · [Before you move on](#check-10)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -553,3 +555,8 @@ This card activity models an idealized intercept-and-resend attack. A mismatch i
 [^8]: [https://www.st-andrews.ac.uk/physics/quvis/simulations_html5/sims/superposition/superposition-mixed-states.html](https://www.st-andrews.ac.uk/physics/quvis/simulations_html5/sims/superposition/superposition-mixed-states.html).
 
 [^9]: [PhET Stern–Gerlach simulation](https://phet.colorado.edu/en/simulations/stern-gerlach).
+
+(check-10)=
+## Before you move on
+
+Choose a worksheet prediction and explain how you would test it with repeated trials.

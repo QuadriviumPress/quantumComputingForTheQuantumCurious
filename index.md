@@ -16,6 +16,10 @@ the chapter-ending worksheets are included.
 
 +++ { "tags": ["no-pdf"] }
 
+## Who this book is for
+
+Readers curious about quantum computing can begin with familiar waves and basic algebra. The early chapters introduce the notation and matrix operations you will use to predict what happens in a quantum circuit.
+
 ## Start reading
 
 Begin with [Introduction to Superposition](chapters/ch-01-introduction-to-superposition.md).
@@ -32,7 +36,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 Yes. In a linear medium opposite displacements can sum to zero during overlap. The pulses continue traveling through each other.
 
-[Review superposition](chapters/ch-01-introduction-to-superposition.md)
+[Review classical superposition](chapters/ch-01-introduction-to-superposition.md#sec-1-1)
 ```
 
 ```{admonition} Does measuring a qubit in an equal superposition give half of each outcome in one trial?
@@ -40,7 +44,7 @@ Yes. In a linear medium opposite displacements can sum to zero during overlap. T
 
 A single measurement in that basis gives one of the two outcomes. Each has probability one half across repeated identical preparations.
 
-[Review qubits](chapters/ch-02-what-is-a-qubit.md)
+[Review qubit amplitudes and measurement](chapters/ch-02-what-is-a-qubit.md#sec-2-1)
 ```
 
 ```{admonition} What happens when you apply the same quantum bit flip twice?
@@ -48,7 +52,7 @@ A single measurement in that basis gives one of the two outcomes. Each has proba
 
 The first flip swaps the amplitudes of zero and one. The second swaps them back, restoring the initial state.
 
-[Review quantum gates](chapters/ch-06-quantum-gates.md)
+[Review the quantum NOT gate](chapters/ch-06-quantum-gates.md#sec-6-2)
 ```
 
 +++

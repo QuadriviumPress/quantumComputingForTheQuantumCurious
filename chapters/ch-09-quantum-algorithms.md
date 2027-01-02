@@ -7,7 +7,7 @@ doi: 10.1007/978-3-030-61601-4_9
 
 +++ { "tags": ["no-pdf"] }
 
-[Big Ideas](#sec-9-5) · [Activities](#sec-9-6) · [Check Your Understanding](#sec-9-7)
+[Big Ideas](#sec-9-5) · [Activities](#sec-9-6) · [Check Your Understanding](#sec-9-7) · [Before you move on](#check-09)
 
 +++
 
@@ -313,3 +313,10 @@ Explore [IBM Quantum Learning's quantum algorithms course](https://quantum.cloud
 [^11]: [IBM Quantum Learning, The Deutsch–Jozsa algorithm](https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/quantum-query-algorithms/deutsch-jozsa-algorithm).
 
 [^12]: [IBM Quantum Learning, Quantum Technology](https://quantum.cloud.ibm.com/learning/en/courses/quantum-business-foundations/quantum-technology).
+
+(check-09)=
+## Before you move on
+
+Choose an algorithm and explain what information the final measurement supplies.
+
+Next · [10. Worksheets](ch-10-worksheets.md)
